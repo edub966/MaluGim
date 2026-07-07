@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaluGim Fitness Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">MG</span>
+        <div>
+          <strong>MaluGim</strong>
+          <small>get sexy baby</small>
+        </div>
+      </div>
+      <nav class="desktop-nav" aria-label="Primary navigation"></nav>
+    </aside>
+
+    <main class="app-main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="todayLabel"></p>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <button class="ghost-button" id="checkinButton" type="button">Weekly check-in</button>
+      </header>
+
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Primary navigation"></nav>
+  </div>
+
+  <dialog class="modal" id="checkinModal">
+    <form method="dialog" class="modal-card" id="checkinForm">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Weekly check-in</p>
+          <h2>Small adjustments, steady progress.</h2>
+        </div>
+        <button class="icon-button" value="cancel" aria-label="Close">x</button>
+      </div>
+      <label>
+        Energy this week
+        <select name="energy">
+          <option>High</option>
+          <option selected>Steady</option>
+          <option>Low</option>
+        </select>
+      </label>
+      <label>
+        Sleep quality
+        <select name="sleep">
+          <option>Great</option>
+          <option selected>Okay</option>
+          <option>Poor</option>
+        </select>
+      </label>
+      <label>
+        Recovery notes
+        <textarea name="notes" rows="4" placeholder="Soreness, confidence, appetite, cycle, stress..."></textarea>
+      </label>
+      <button class="primary-button" value="save">Save check-in</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
